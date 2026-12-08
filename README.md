@@ -248,7 +248,7 @@ Competitive programming: 1,000+ problems solved in C++: 620+ on Codeforces (110+
 
 </details>
 
-Now: AI Engineer at Invences Inc. (since Dec 2026). Before that, Software Development Engineer at Imperial Platforms (remote, Mar to Nov 2026), working on AI-agent and LLM application features, backend APIs and data models, and cloud/DevOps work.
+Now: AI Engineer at Invences Inc. (since Dec 2026). Before that, Software Development Engineer at Imperial Platforms (Mar to Nov 2026), working on AI-agent and LLM application features, backend APIs and data models, and cloud/DevOps work.
 
 ## Toolbox
 
