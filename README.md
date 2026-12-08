@@ -230,7 +230,7 @@ Competitive programming: 1,000+ problems solved in C++: 620+ on Codeforces (110+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg">
-  <img src="assets/journey-light.svg" width="100%" alt="Timeline in two panels. 2018 to 2025 by year: B.Tech in Computer Science Engineering at Delhi Technological University, founding MicroNutrition in 2021, a first-author IEEE paper, the MemoryWizard test-prep platform, and an M.S. in Computer Science at Columbia University. 2026 by month: SDE at Imperial Platforms from Mar to Nov 2026, AI Engineer at Invences Inc. from Dec 2026, Cogmoz, ProofLab (Top-5 Finalist), SPECTRUM (Finalist) and CORTEX.">
+  <img src="assets/journey-light.svg" width="100%" alt="Timeline in two panels. 2018 to 2025 by year: B.Tech in Computer Science Engineering at Delhi Technological University, founding MicroNutrition in 2021, a first-author IEEE paper, the MemoryWizard test-prep platform, and an M.S. in Computer Science at Columbia University. 2026 by month: SDE at Imperial Platforms from Mar to Dec 2026, AI Engineer at Invences Inc. from Dec 2026, Cogmoz, ProofLab (Top-5 Finalist), SPECTRUM (Finalist) and CORTEX.">
 </picture>
 </p>
 
@@ -244,11 +244,11 @@ Competitive programming: 1,000+ problems solved in C++: 620+ on Codeforces (110+
 - **2022.** First-author IEEE paper (ICAC3N 2022).
 - **2022 to 2023.** MemoryWizard, a Flutter and Firebase test-prep platform for a NEET coaching institute.
 - **2024 to 2025.** M.S. in Computer Science, Columbia University. Coursework: Distributed Systems, Computer Networks, Databases, Analysis of Algorithms.
-- **2026.** SDE at Imperial Platforms, Mar to Nov 2026; AI Engineer at Invences Inc., Dec 2026 to now. Cogmoz (Jul to Sep), ProofLab, Top-5 Finalist (Oct), SPECTRUM, Finalist (Nov), and CORTEX (Nov).
+- **2026.** SDE at Imperial Platforms, Mar to Dec 2026; AI Engineer at Invences Inc., Dec 2026 to now. Cogmoz (Jul to Sep), ProofLab, Top-5 Finalist (Oct), SPECTRUM, Finalist (Nov), and CORTEX (Nov).
 
 </details>
 
-Now: AI Engineer at Invences Inc. (since Dec 2026). Before that, Software Development Engineer at Imperial Platforms (Mar to Nov 2026), working on AI-agent and LLM application features, backend APIs and data models, and cloud/DevOps work.
+Now: AI Engineer at Invences Inc. (since Dec 2026). Before that, Software Development Engineer at Imperial Platforms (Mar to Dec 2026), working on AI-agent and LLM application features, backend APIs and data models, and cloud/DevOps work.
 
 ## Toolbox
 
