@@ -2,13 +2,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Arth Singh. Software Engineer, AI Systems and Agent Infrastructure. I build AI agents and the systems behind them: long-term memory, retrieval, multi-agent orchestration, evaluation and auditability, on backend engineering in Python and TypeScript. New York. M.S. in Computer Science, Columbia University. Open to SDE and AI Engineer roles. The drawing shows a row of Ed25519-signed, hash-chained ledger entries under a Merkle root: the audit ledger I built for SPECTRUM.">
+  <img src="assets/hero-light.svg" width="100%" alt="Arth Singh. AI Engineer at Invences Inc., AI Systems and Agent Infrastructure. I build AI agents and the systems behind them: long-term memory, retrieval, multi-agent orchestration, evaluation and auditability, on backend engineering in Python and TypeScript. New York. M.S. in Computer Science, Columbia University. Open to AI Engineer and SDE roles. The drawing shows a row of Ed25519-signed, hash-chained ledger entries under a Merkle root: the audit ledger I built for SPECTRUM.">
 </picture>
 </p>
 
-**I'm Arth Singh, a software engineer in New York (M.S. Computer Science, Columbia).** I build AI agents and the systems behind them: long-term memory and retrieval, multi-agent orchestration, LLM evaluation, and audit trails with human-in-the-loop approval. Underneath it is backend engineering in Python and TypeScript: APIs, data models, tests and CI/CD.
+**I'm Arth Singh, an AI Engineer at Invences Inc., based in New York (M.S. Computer Science, Columbia).** I build AI agents and the systems behind them: long-term memory and retrieval, multi-agent orchestration, LLM evaluation, and audit trails with human-in-the-loop approval. Underneath it is backend engineering in Python and TypeScript: APIs, data models, tests and CI/CD.
 
-**Open to SDE and AI Engineer roles.** &nbsp; [<img src="assets/btn-linkedin.svg" height="28" align="middle" alt="LinkedIn">][linkedin] [<img src="assets/btn-email.svg" height="28" align="middle" alt="Email">][email]
+**Open to AI Engineer and SDE roles.** &nbsp; [<img src="assets/btn-linkedin.svg" height="28" align="middle" alt="LinkedIn">][linkedin] [<img src="assets/btn-email.svg" height="28" align="middle" alt="Email">][email]
 
 **Core areas:** LLM agents and agentic AI · multi-agent orchestration · retrieval-augmented generation (RAG) and information retrieval (BM25, rank fusion, opt-in hybrid search) · Model Context Protocol (MCP) and tool calling · context engineering · LLM evaluation · trustworthy AI (guardrails, human-in-the-loop approval, audit trails) · AI observability (agent token-spend, audit-log and latency-drift monitoring) · backend APIs, PostgreSQL and distributed-systems patterns
 
@@ -230,7 +230,7 @@ Competitive programming: 1,000+ problems solved in C++: 620+ on Codeforces (110+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg">
-  <img src="assets/journey-light.svg" width="100%" alt="Timeline in two panels. 2018 to 2025 by year: B.Tech in Computer Science Engineering at Delhi Technological University, founding MicroNutrition in 2021, a first-author IEEE paper, the MemoryWizard test-prep platform, and an M.S. in Computer Science at Columbia University. 2026 by month: SDE at Imperial Platforms from Mar 2026 to now, Cogmoz, ProofLab (Top-5 Finalist), SPECTRUM (Finalist) and CORTEX.">
+  <img src="assets/journey-light.svg" width="100%" alt="Timeline in two panels. 2018 to 2025 by year: B.Tech in Computer Science Engineering at Delhi Technological University, founding MicroNutrition in 2021, a first-author IEEE paper, the MemoryWizard test-prep platform, and an M.S. in Computer Science at Columbia University. 2026 by month: SDE at Imperial Platforms from Mar to Nov 2026, AI Engineer at Invences Inc. from Dec 2026, Cogmoz, ProofLab (Top-5 Finalist), SPECTRUM (Finalist) and CORTEX.">
 </picture>
 </p>
 
@@ -244,11 +244,11 @@ Competitive programming: 1,000+ problems solved in C++: 620+ on Codeforces (110+
 - **2022.** First-author IEEE paper (ICAC3N 2022).
 - **2022 to 2023.** MemoryWizard, a Flutter and Firebase test-prep platform for a NEET coaching institute.
 - **2024 to 2025.** M.S. in Computer Science, Columbia University. Coursework: Distributed Systems, Computer Networks, Databases, Analysis of Algorithms.
-- **2026.** SDE at Imperial Platforms, Mar 2026 to now. Cogmoz (Jul to Sep), ProofLab, Top-5 Finalist (Oct), SPECTRUM, Finalist (Nov), and CORTEX (Nov).
+- **2026.** SDE at Imperial Platforms, Mar to Nov 2026; AI Engineer at Invences Inc., Dec 2026 to now. Cogmoz (Jul to Sep), ProofLab, Top-5 Finalist (Oct), SPECTRUM, Finalist (Nov), and CORTEX (Nov).
 
 </details>
 
-Now: Software Development Engineer at Imperial Platforms (remote, since Mar 2026), working on AI-agent and LLM application features, backend APIs and data models, and cloud/DevOps work.
+Now: AI Engineer at Invences Inc. (since Dec 2026). Before that, Software Development Engineer at Imperial Platforms (remote, Mar to Nov 2026), working on AI-agent and LLM application features, backend APIs and data models, and cloud/DevOps work.
 
 ## Toolbox
 
@@ -276,7 +276,7 @@ The icons and the first seven rows are tools and techniques my own code uses. Th
 
 ## Contact
 
-Open to SDE and AI Engineer roles. LinkedIn is the fastest way to reach me.
+Open to AI Engineer and SDE roles. LinkedIn is the fastest way to reach me.
 
 [<img src="assets/btn-linkedin.svg" height="32" alt="LinkedIn">][linkedin] [<img src="assets/btn-email.svg" height="32" alt="Email">][email]
 
